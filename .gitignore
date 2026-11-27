@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# LaTeX build output
+build/
+
+# Literature
+literature/
+notes/
+
+# Python
+__pycache__/
+# Main document
+main.tex
+
+# Hidden
+hidden/

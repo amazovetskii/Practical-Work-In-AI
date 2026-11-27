@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-11-26T12:44:09",
+  "repeats": 50,
+  "params": {
+    "n_time": 20000,
+    "M": 252,
+    "seed": 10,
+    "statistic": "min"
+  },
+  "costs": {
+    "cost_A": 3.821012505795806e-06,
+    "cost_C": 5.8300001546740533e-08,
+    "cost_C_prime": 8.356256876140834e-09,
+    "c": 0.015257736387491443,
+    "c_prime": 0.002186922147851088
+  },
+  "device": {
+    "cpu": "Apple M1 Pro",
+    "cpu_count": 8,
+    "machine": "arm64",
+    "os": "Darwin 27.0.0",
+    "python_version": "3.13.13",
+    "numpy_version": "2.4.6"
+  }
+}
