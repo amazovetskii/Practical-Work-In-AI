@@ -8,6 +8,15 @@ METHOD_STYLES = {
     "CVEM b_hat": {"color": "tab:orange", "marker": "s"},
 }
 
+# legend labels in the notation of the paper (keys are the method names used in the results)
+METHOD_LABELS = {
+    "MC": "plain MC",
+    "CV b_ref": r"CV, $b_{\mathrm{ref}}$",
+    "CV b_hat": r"CV, $\hat{b}$",
+    "CVEM b_ref": r"CVEM, $b_{\mathrm{ref}}(N')$",
+    "CVEM b_hat": r"CVEM, $\hat{b}(N')$",
+}
+
 
 def _mc_reference_mse(df_B: pd.DataFrame, normalize_by: str) -> float:
     """MSE of plain MC for one budget B, used as the denominator of the ratio."""
@@ -73,7 +82,7 @@ def plot_mse_ratio_vs_kappa(results: pd.DataFrame,
             ax.fill_between(kappa, lower, ratio + half_band,
                             color=style.get("color"), alpha=0.2, linewidth=0)
             ax.plot(kappa, ratio, linestyle="none", markersize=4,
-                    label=f"{method} (empirical)", **style)
+                    label=f"{METHOD_LABELS.get(method, method)} (empirical)", **style)
             if method.endswith("b_ref"):
                 ax.plot(kappa, ratio_theory, color="black", linewidth=1.2,
                         label="theory")

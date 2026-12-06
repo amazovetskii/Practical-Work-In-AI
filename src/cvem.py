@@ -10,7 +10,7 @@ def sample_GBM_log_paths(N: int, T: float, M: int, r: float,
     ----------
     N : Number of GBM paths
     T : Maturity
-    M : Number of discretization steps
+    M : number of monitoring dates t_m = m T / M (exact sampling, no discretisation)
     r : risk-free rate
     sigma : volatility term
     S_0 : initial price of the underlying
@@ -71,7 +71,7 @@ def geometric_mean_lognormal_params(T: float, M: int, r: float, sigma: float,
     Parameters
     ----------
     T : Maturity
-    M : Number of discretization steps
+    M : number of monitoring dates t_m = m T / M (exact sampling, no discretisation)
     r : risk-free rate
     sigma : volatility term
     S_0 : initial price of the underlying
@@ -95,7 +95,7 @@ def discounted_geometric_asian_exact_mean(T: float, M: int, r: float, sigma: flo
     Parameters
     ----------
     T : Maturity
-    M : Number of discretization steps
+    M : number of monitoring dates t_m = m T / M (exact sampling, no discretisation)
     r : risk-free rate
     sigma : volatility term
     S_0 : initial price of the underlying
@@ -129,7 +129,7 @@ def sample_discounted_geometric_asian_aux(N_prime: int, T: float, M: int, r: flo
     ----------
     N_prime : size N' of the auxiliary sample
     T : Maturity (payment date of the option)
-    M : Number of discretization steps
+    M : number of monitoring dates t_m = m T / M (exact sampling, no discretisation)
     r : risk-free rate
     sigma : volatility term
     S_0 : initial price of the underlying
